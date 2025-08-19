@@ -1,0 +1,40 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+  
+.header-title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+  }
+  
+#icon{
+    height:.5rem;
+    background-color: rgb(196, 1, 196);
+    width: 2.5%;
+    /* width: 10%; */
+    border-radius: 2rem;
+}
+/* #downArrow{
+    
+} */
+#accordionItemId{
+    display: inline;
+    color: grey;
+}
+
+.subHeading{
+    color:grey;
+}
+
+
+.material-symbols-outlined {
+    font-size: 24px;
+    color: #333;
+  }
+
+/* #accordionId{
+    height: 60.75vh !important;
+    height: 120.8vh; 
+    width: 79.2vw;
+} */

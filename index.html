@@ -1,16 +1,155 @@
-        <html>
-        <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, height=device-height, user-scalable=no, initial-scale=1.0" />
-        <title>Crio Feed</title>
-        <meta name="description" content="Crio Feed Website" />
-        <link rel="stylesheet" href="resources/css/index.css">
-        </head>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, height=device-height, user-scalable=no, initial-scale=1.0"
+    />
+    <title>Crio Feed</title>
+    <meta name="description" content="Crio Feed Website" />
+    <link rel="stylesheet" href="resources/css/index.css" />
 
-        <body>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
 
-        <div class="h1">Write your code in this file</div>
-        <script src="resources/data/magazines.js"></script>
-        <script src="resources/js/index.js"></script>
-        </body>
-        </html>
+    <!-- Font Style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <!-- <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script> -->
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-light bg-light sticky-top bg-body-tertiary">
+        <div
+          class="container-fluid d-flex justify-content-center text-start mt-4"
+        >
+          <!-- <div class="container d-flex text-start mt-4"> -->
+          <div class="col-12 col-xs-11 col-sm-11 col-md-11 col-lg-11">
+            <!-- <div> -->
+            <a class="navbar-brand mb-3" href="#">
+              <div id="icon"></div>
+              <p class="header-title">
+                Crio News Feed
+                <!-- <span class="material-symbols-outlined" id="upArrow">
+                  keyboard_arrow_up
+                  </span> -->
+              </p>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <div
+        class="container-fluid d-flex justify-content-center text-start mt-4"
+      >
+        <!-- <div class="container d-flex text-start mt-4"> -->
+        <div class="col-12 col-xs-11 col-sm-11 col-md-11 col-lg-11">
+          <!-- <div> -->
+          <h3>Today</h3>
+          <!-- <span class="material-symbols-outlined" id="downArrow">
+            keyboard_arrow_down
+            </span> -->
+          <!-- <br /> -->
+          <p class="subHeading">The insights you need to keep ahead</p>
+        </div>
+      </div>
+      <!-- <div class="container text-start mt-4">
+        <h3>Today</h3>
+        <p>The insights you need to keep ahead</p>
+      </div> -->
+    </header>
+
+    <main>
+      <div class="container-fluid d-flex justify-content-center my-4">
+        <!-- <div class="container d-flex my-4"> -->
+        <div class="col-12 col-xs-11 col-sm-11 col-md-11 col-lg-11">
+          <!-- <div> -->
+          <!-- <div class="accordion" id="accordionId"></div> -->
+          <div class="accordion" id="accordionId"></div>
+        </div>
+      </div>
+      <!-- <div class="continer my-4">
+        <div class="accordion" id="accordionId"></div>
+      </div> -->
+    </main>
+    <!-- <div class="h1">Write your code in this file</div> -->
+    
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+      integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+      crossorigin="anonymous"
+    ></script>
+    <script src="resources/data/magazines.js"></script>
+    <script src="resources/js/index.js"></script>
+  </body>
+</html>
+
+<!-- <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            Accordion Item #1
+            </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+            <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+            </div>
+        </div>
+        </div>
+</div> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crio News Feed</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid justify-content-center">
+      <span class="navbar-brand mb-0 h1">📰 Crio News Feed</span>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <div class="accordion" id="newsAccordion"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>;
+  <script type="module" src="./resources/data/magazines.js"></script>
+  <script  type="module" src="./resources/js/index.js"></script>
+</body>
+</html> -->
